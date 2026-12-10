@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# TODO: замінити TODO-domain.ua на справжній домен
+Sitemap: https://TODO-domain.ua/sitemap.xml

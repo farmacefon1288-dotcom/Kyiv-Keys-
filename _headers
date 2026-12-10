@@ -1,0 +1,15 @@
+# Netlify: як довго браузер може тримати файли в памʼяті (кеш)
+# Фото й іконки — 30 днів. Якщо заміниш фото, дай йому нову назву файлу.
+/img/*
+  Cache-Control: public, max-age=2592000
+
+/favicon.ico
+  Cache-Control: public, max-age=2592000
+/favicon.svg
+  Cache-Control: public, max-age=2592000
+/favicon-512.png
+  Cache-Control: public, max-age=2592000
+/apple-touch-icon.png
+  Cache-Control: public, max-age=2592000
+/og-image.jpg
+  Cache-Control: public, max-age=2592000

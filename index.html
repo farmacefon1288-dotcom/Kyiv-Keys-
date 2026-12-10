@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KYIV KEYS — оренда й купівля квартир у Києві | Агенція</title>
+<meta name="description" content="Агенція нерухомості KYIV KEYS: оренда й купівля квартир у Києві. Перевіряємо кожен об'єкт і власника — ви бачите лише те, що варто подивитися.">
+<meta name="theme-color" content="#0e0c0a">
+<!-- TODO: вписати справжній домен у canonical, og:url, og:image (повна адреса з https://) -->
+<link rel="canonical" href="https://TODO-domain.ua/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KYIV KEYS">
+<meta property="og:title" content="KYIV KEYS — оренда й купівля квартир у Києві">
+<meta property="og:description" content="Підбираємо квартири для оренди й купівлі в Києві. Перевіряємо кожен об'єкт і власника.">
+<meta property="og:url" content="https://TODO-domain.ua/">
+<meta property="og:image" content="https://TODO-domain.ua/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
+<link rel="preconnect" href="https://res.cloudinary.com">
+<link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+<link rel="preload" as="image" href="https://res.cloudinary.com/o97tftly/video/upload/so_0,w_1280,f_auto,q_auto/v1796556940/veo-3.1-generate-001_Create_one_continuous_photorealistic_shot_from_the_stormy_night_start_frame_to_t-0.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300..700&display=swap"></noscript>
+<!-- GA4: вставити тег тут (TODO); подія generate_lead уже відправляється з форми -->
+<!-- Meta Pixel: вставити тут (TODO) -->
+<!-- TODO Schema.org: коли будуть СПРАВЖНІ дані агенції, розкоментувати й заповнити
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"KYIV KEYS","url":"https://TODO-domain.ua/","logo":"https://TODO-domain.ua/apple-touch-icon.png","image":"https://TODO-domain.ua/og-image.jpg","telephone":"TODO","email":"TODO","address":{"@type":"PostalAddress","streetAddress":"TODO","addressLocality":"Київ","addressCountry":"UA"},"areaServed":"Київ","sameAs":["TODO Telegram","TODO Instagram"]}
+</script>
+-->
+<style>
+/* VOICE: тиха вечірня розкіш — спокійно, впевнено, без крику
+   IDEA: ключ і замкова щілина — агенція «відмикає» Київ для клієнта
+   PICTURE: великі вечірні інтер'єри з теплим світлом на весь екран
+   COLOUR and TYPE: фон майже чорний теплий / текст молочний / допоміжний сірий-пісок / акцент теплий пісок; Manrope 300 великі заголовки
+   LAYOUT: мобільний спершу; герой із скляним пошуком, каталог скляних карток, підбір у кінці, кнопка дії завжди видна
+*/
+:root{--bg:#0e0c0a;--bg2:#16130f;--ink:#f3eee6;--mut:#a9a197;--acc:#d8b27a;--acc-ink:#1a140c;
+--glass:rgba(255,248,236,.06);--gline:rgba(255,248,236,.14);--r:22px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-weight:300;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(40px,8vw,88px)}h2{font-size:clamp(32px,5vw,56px)}h3{font-size:22px;font-weight:500;line-height:1.25}
+p{margin:0}.mut{color:var(--mut)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(72px,10vw,140px) 0}
+.eyebrow{font-size:14px;color:var(--acc);font-weight:500;margin-bottom:18px;display:flex;gap:10px;align-items:center}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--acc)}
+.glass{background:var(--glass);border:1px solid var(--gline);border-radius:var(--r);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;background:var(--acc);color:var(--acc-ink);font:700 16px Manrope,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:#e6c592;transform:translateY(-1px)}
+.btn.line{background:transparent;color:var(--ink);border:1px solid var(--gline)}.btn.line:hover{background:var(--glass)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+/* nav */
+nav{position:fixed;inset:12px 12px auto;z-index:20;transition:transform .35s ease}
+nav.up{transform:translateY(calc(-100% - 16px))}
+#catalog{padding-top:calc(var(--navH,80px) + 20px)}
+nav .glass{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 20px;max-width:1240px;margin:0 auto;background:rgba(20,17,13,.55)}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:.14em;font-size:15px;white-space:nowrap}
+.menu{display:flex;gap:26px;margin-left:auto}.menu a{color:var(--mut);text-decoration:none;font-size:15px}.menu a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--gline);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;color:var(--mut);font:600 13px Manrope,sans-serif;min-width:40px;min-height:34px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+/* hero */
+/* scroll-driven hero: доріжка 2 екрани, hero прилипає зверху, відео йде разом зі скролом */
+.hero-track{position:relative;height:200svh}
+.hero{position:sticky;top:0;height:100svh;min-height:100svh;overflow:hidden;display:grid;align-items:end;padding:120px 0 40px}
+.hero .wrap{will-change:transform,opacity}
+.hero>video{transform-origin:center 40%;will-change:transform}
+@media(prefers-reduced-motion:reduce){.hero-track{height:auto}.hero{position:relative}}
+.hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;background:var(--bg)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,12,10,.5) 0%,rgba(14,12,10,.35) 35%,rgba(14,12,10,.92) 85%,var(--bg))}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero p.lead{text-shadow:0 1px 12px rgba(0,0,0,.7);font-size:clamp(17px,2vw,20px);color:#d6cec3;max-width:520px;margin:22px 0 30px}
+.search{padding:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:end;margin-top:8px;max-width:560px}
+.deal{display:flex;border:1px solid var(--gline);border-radius:14px;padding:4px;height:52px}
+.deal button{flex:1;background:none;border:0;color:var(--mut);font:600 15px Manrope,sans-serif;padding:0 16px;border-radius:10px;cursor:pointer;white-space:nowrap}
+.deal button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+label.f{display:grid;gap:6px;font-size:13px;color:var(--mut)}
+select,input,textarea{font:16px Manrope,sans-serif;color:var(--ink);background:rgba(0,0,0,.28);border:1px solid var(--gline);border-radius:14px;min-height:52px;padding:0 14px;width:100%}
+textarea{padding:14px;min-height:96px;resize:vertical}
+select option{background:var(--bg2)}
+.demo{font-size:13px;color:var(--mut);margin-top:16px}
+/* problem / steps */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.pains{display:grid;gap:14px;margin-top:34px}
+.pains div{padding:22px 24px}.pains b{display:block;font-weight:500;font-size:18px;margin-bottom:4px}
+.pic{border-radius:28px;overflow:hidden;aspect-ratio:4/5}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.steps div{padding:28px}.steps em{font-style:normal;color:var(--acc);font-size:14px;font-weight:600}
+.steps h3{margin:14px 0 8px}
+/* catalog */
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:36px;padding:14px}
+.bar label.f{flex:1 1 160px}
+.count{margin:22px 0 0;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:20px}
+.card{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;cursor:pointer;border:1px solid var(--gline);background:var(--bg2);text-align:left;padding:0;color:inherit;font:inherit;width:100%}
+.card img{transition:transform .6s}.card:hover img{transform:scale(1.04)}
+.card .info{position:absolute;left:12px;right:12px;bottom:12px;padding:16px 18px;background:rgba(20,17,13,.5)}
+.card .price{font-size:24px;font-weight:500;white-space:nowrap}
+.card .meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:#d6cec3;font-size:14px;margin-top:4px}
+.chip{position:absolute;top:14px;left:14px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;background:rgba(20,17,13,.55)}
+.empty{padding:40px;text-align:center;display:none}
+/* stats + reviews */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding-top:8px;padding-bottom:clamp(56px,8vw,96px)}
+.stats div{padding:26px 28px}.stats b{display:block;font-size:clamp(36px,5vw,56px);font-weight:300;line-height:1;color:var(--acc);white-space:nowrap}.stats span{color:var(--mut);display:block;margin-top:10px}
+.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.rev{margin:0;padding:28px;display:grid;gap:18px;align-content:start}
+.stars{color:var(--acc);letter-spacing:3px;font-size:16px}
+.rev blockquote{margin:0;font-size:17px;line-height:1.6}
+.who{display:flex;gap:14px;align-items:center}.ava{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(216,178,122,.14);border:1px solid rgba(216,178,122,.4);color:var(--acc);font-weight:600}
+.who b{display:block;font-weight:500}.who small{color:var(--mut);font-size:14px}
+.note{font-size:13px;color:var(--mut);margin-top:18px}
+/* faq */
+details{padding:0 24px;margin-top:12px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:center;padding:22px 0;font-size:18px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary span{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--gline);display:grid;place-items:center;transition:transform .25s}
+details[open] summary span{transform:rotate(45deg);background:var(--ink);color:var(--bg)}
+details p{color:var(--mut);padding-bottom:22px;max-width:70ch}
+/* pick */
+.pick{position:relative;overflow:hidden}
+.pick>img{position:absolute;inset:0;opacity:1;object-position:center bottom;filter:brightness(1.3) contrast(1.05) saturate(1.05)}
+#pick form.glass{background:rgba(26,22,18,.72);border-color:rgba(255,248,236,.16);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+/* фото кімнати добре видно; легке затемнення під текстом і плавні переходи до сусідніх блоків */
+.pick::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,var(--bg) 0%,rgba(14,12,10,0) 14%,rgba(14,12,10,0) 82%,var(--bg) 100%),linear-gradient(90deg,rgba(14,12,10,.3) 0%,rgba(14,12,10,.35) 40%,rgba(14,12,10,.1) 100%)}
+.pick .wrap{position:relative;z-index:2}
+form{padding:clamp(22px,3vw,34px);display:grid;gap:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.err{color:#f0a48a;font-size:14px;min-height:20px}
+.ok{display:none;text-align:center;padding:34px 10px}.ok.on{display:block}
+/* modal */
+dialog{border:0;padding:0;background:transparent;color:var(--ink);max-width:min(980px,94vw);width:100%}
+dialog::backdrop{background:rgba(6,5,4,.75);backdrop-filter:blur(6px)}
+.m{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);overflow:hidden;background:rgba(26,22,17,.92)}
+.m .ph{min-height:420px}
+.m .body{padding:30px;display:grid;gap:18px;align-content:start}
+.specs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.specs div{padding:12px 14px;border:1px solid var(--gline);border-radius:14px}.specs b{display:block;font-weight:500;font-size:17px}
+.specs small{color:var(--mut);font-size:13px}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--gline);background:rgba(20,17,13,.6);color:var(--ink);font-size:22px;cursor:pointer;z-index:2}
+/* footer */
+footer{padding:80px 0 40px;border-top:1px solid var(--gline);min-height:100dvh;display:flex;flex-direction:column;justify-content:center}
+footer>.wrap{width:100%}
+.big{font-size:clamp(56px,15vw,220px);font-weight:300;letter-spacing:-.04em;line-height:.9;margin:0 0 40px;white-space:nowrap;padding:0 max(5vw,18px);text-align:center;overflow:hidden}
+.big span{display:inline-block;padding-right:.04em}
+/* ФУТЕР: фон кухні плавно наближається 100% → 104% → 100% за 5 с, текст стоїть на місці */
+footer{position:relative;overflow:hidden;isolation:isolate}
+footer>.fbg{position:absolute;inset:0;z-index:-2;background:url(img/footer-kitchen.webp) center 55%/cover no-repeat;animation:fzoom 5s ease-in-out infinite;will-change:transform}
+footer::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,rgba(14,12,10,.72) 22%,rgba(14,12,10,.68) 60%,rgba(14,12,10,.9) 100%)}
+/* колонки футера притиснуті до низу; напис тримає своє місце через відступ знизу (рахує JS) */
+footer>.wrap{position:absolute;left:0;right:0;bottom:clamp(32px,6vh,64px)}
+@keyframes fzoom{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+/* анімація кухні працює навіть коли в системі вимкнені анімації (бажання власника сайту) */
+@media(prefers-reduced-motion:reduce){footer>.fbg{animation:fzoom 5s ease-in-out infinite!important}}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cols a[href^="tel"],.cols a[href^="mailto"]{color:var(--ink)}
+@media(hover:none){.dots button{width:36px;height:44px}}
+.cols{display:flex;flex-wrap:wrap;gap:24px 64px;color:var(--mut);font-size:15px}.cols a{color:var(--ink);text-decoration:none}
+.float{display:none}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--gline);background:none;color:var(--ink);cursor:pointer;place-items:center}
+.drop{display:none;max-width:1240px;margin:8px auto 0;padding:10px;flex-direction:column;background:rgba(20,17,13,.85)}
+.drop a{color:var(--ink);text-decoration:none;font-size:18px;padding:14px 16px;border-radius:14px}.drop a:hover{background:var(--glass)}
+.drop.on{display:flex}
+.drop:not(.on){display:none!important}
+@media(hover:none){.card:hover img{transform:none}.btn:hover{transform:none}}
+/* ВІДГУКИ і ФУТЕР рівно в екран (комп'ютер) */
+@media(min-width:1025px) and (min-height:640px){
+#reviews{min-height:100dvh;display:flex;align-items:center;padding:calc(var(--navH,80px) + 8px) 0 clamp(20px,4vh,56px)}
+#reviews>.wrap{width:100%}
+#reviews .revs{margin-top:clamp(0px,1vh,20px);padding-bottom:clamp(24px,4vh,48px)}
+#reviews h2{font-size:clamp(30px,min(5vw,6vh),56px)}
+#reviews .rev{padding:clamp(20px,3.2vh,32px);gap:clamp(10px,2vh,22px)}
+#reviews .rev blockquote{font-size:clamp(15px,2.3vh,17px)}
+#reviews .rev .ava{width:clamp(56px,8vh,72px);height:clamp(56px,8vh,72px)}
+footer{min-height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:clamp(32px,6vh,80px) 0}
+footer>.wrap{width:100%}
+}
+/* ЗАКЛИК ДО ДІЇ на один екран (комп'ютер) */
+@media(min-width:901px){
+#pick{min-height:100dvh;display:flex;align-items:center;padding:clamp(24px,4vh,56px) 0}
+#pick>.wrap{width:100%}
+#pick form{padding:clamp(18px,2.6vh,30px);gap:clamp(8px,1.3vh,14px)}
+#pick #fields{gap:clamp(8px,1.3vh,14px)!important}
+#pick .two{gap:clamp(8px,1.2vh,12px)}
+#pick label.f{gap:4px}
+#pick select,#pick input{min-height:clamp(42px,5.6vh,52px)}
+#pick textarea{min-height:clamp(56px,8vh,96px);height:clamp(56px,8vh,96px)}
+#pick .err{min-height:0}
+#pick .err:empty{display:none}
+#pick .btn{min-height:clamp(46px,6vh,52px)}
+}
+/* ВІДГУКИ — стиль «золоте скло» */
+#reviews{position:relative;overflow:hidden;background:var(--bg)!important}
+#reviews::before{content:"";position:absolute;inset:-40px;background:url(img/hero-poster.webp) center/cover;filter:blur(14px) saturate(.8);opacity:.38;transform:scale(1.08)}
+#reviews::after{content:"";position:absolute;inset:0;background:radial-gradient(55% 65% at 0% 30%,rgba(216,178,122,.18),transparent 70%),radial-gradient(45% 55% at 100% 85%,rgba(216,178,122,.10),transparent 70%),linear-gradient(180deg,var(--bg),rgba(14,12,10,.55) 25%,rgba(14,12,10,.6) 75%,var(--bg))}
+#reviews>.wrap{position:relative;z-index:1}
+#reviews .eyebrow{justify-content:center;text-transform:uppercase;letter-spacing:.22em;font-size:13px}
+#reviews .eyebrow::before{display:none}
+#reviews h2{text-align:center}
+#reviews h2 .acc{display:block;background:linear-gradient(90deg,#c9995a,#f0d3a2 50%,#c9995a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.revs{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:24px;scrollbar-width:none;padding:24px 24px 48px;margin:20px -24px 0}
+.revs::-webkit-scrollbar{display:none}
+.rev{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;position:relative;padding:32px;gap:22px;background:linear-gradient(180deg,rgba(255,248,236,.08),rgba(255,248,236,.03));box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.rev::before,.rev::after{content:"";position:absolute;left:16%;right:16%;height:1px;background:linear-gradient(90deg,transparent,var(--acc),transparent);box-shadow:0 0 18px 2px rgba(216,178,122,.45)}
+.rev::before{top:-1px}.rev::after{bottom:-1px}
+.rev .who{order:-1;gap:18px}
+.rev .ava{width:72px;height:72px;font-size:22px;border:2px solid var(--acc);background:radial-gradient(circle at 35% 30%,#3b3228,#16130f);box-shadow:0 0 0 4px rgba(216,178,122,.12),0 0 26px rgba(216,178,122,.35)}
+.rev .who b{font-size:19px;font-weight:600}
+.rev .stars{font-size:20px;letter-spacing:5px}
+.rev blockquote{color:#e9e2d8}
+.rnav{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:18px}
+.rnav[hidden]{display:none}
+.rnav .arr{width:56px;height:56px;border-radius:50%;border:1px solid var(--gline);background:rgba(255,248,236,.06);color:var(--acc);font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.rnav .arr:hover{background:rgba(255,248,236,.12)}
+.dots{display:flex;align-items:center}
+.dots button{width:24px;height:24px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button::after{content:"";width:7px;height:7px;border-radius:50%;background:rgba(255,248,236,.3);transition:.25s}
+.dots button[aria-current=true]::after{width:12px;height:12px;background:var(--acc);box-shadow:0 0 12px var(--acc)}
+/* відгуки як на макеті: тонка золота рамка, фото-аватар, фото квартири справа */
+.rev{border-color:rgba(216,178,122,.42);border-radius:20px}
+.rev::before,.rev::after{display:none}
+.rtop{order:-1;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.rev .ava{width:66px;height:66px;object-fit:cover;border:2px solid rgba(216,178,122,.55);box-shadow:0 0 18px rgba(216,178,122,.18);background:var(--bg2)}
+.rev .who b{font-weight:500}
+.rph{flex:none;width:156px;height:110px;border-radius:12px;border:1px solid rgba(216,178,122,.4);box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.rev .stars{color:#c9a77a;font-size:17px;letter-spacing:4px}
+@media(min-width:901px){
+.revs{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:20px;overflow:visible;padding:0;margin:clamp(20px,3vh,36px) 0 0}
+.rev{flex:none;gap:clamp(12px,2vh,20px);padding:clamp(20px,3vh,28px)}
+.rv1{grid-column:1/11}.rv2{grid-column:11/18}.rv3{grid-column:18/25}.rv4{grid-column:4/15}.rv5{grid-column:15/25}
+.rnav{display:none!important}
+}
+@media(min-width:1025px) and (min-height:640px){
+#reviews{padding:clamp(20px,4vh,44px) 0!important}
+#reviews .eyebrow{margin-bottom:clamp(6px,1.4vh,14px)}
+#reviews h2{font-size:clamp(30px,min(4.4vw,5.6vh),52px)}
+#reviews .revs{margin-top:clamp(14px,2.6vh,30px)!important;padding-bottom:0!important;gap:clamp(12px,2vh,20px)}
+#reviews .rev{padding:clamp(16px,2.4vh,26px) clamp(18px,2vw,26px);gap:clamp(8px,1.4vh,16px)}
+#reviews .rev .ava{width:clamp(48px,7vh,66px);height:clamp(48px,7vh,66px)}
+#reviews .rph{width:clamp(110px,10vw,156px);height:clamp(72px,12vh,110px)}
+#reviews .rev blockquote{font-size:clamp(14px,2vh,16px);line-height:1.55}
+#reviews .rev .who b{font-size:clamp(16px,2.2vh,19px)}
+#reviews .rev .stars{font-size:clamp(14px,2vh,17px)}
+}
+@media(max-width:900px){.rev{flex-basis:78%}}
+@media(max-width:600px){.rtop{flex-wrap:wrap}.rtop .who{flex:1 1 100%}.rph{width:100%;height:150px}.rev .ava{width:56px;height:56px}}
+@media(max-width:600px){.rev{flex-basis:88%;padding:24px}.rev .ava{width:60px;height:60px}}
+
+/* ПРОПОЗИЦІЯ на один екран (комп'ютер): заголовок + фільтр + 6 карток під шапкою */
+@media(min-width:1025px) and (min-height:640px){
+#catalog{height:100dvh;padding:calc(var(--navH,84px) + clamp(14px,2.4vh,30px)) 0 clamp(14px,2.4vh,30px);display:flex;flex-direction:column}
+#catalog>.wrap{flex:1;min-height:0;width:100%;display:flex;flex-direction:column}
+#catalog .eyebrow{margin-bottom:clamp(6px,1.2vh,14px)}
+#catalog h2{font-size:clamp(30px,min(4vw,5vh),56px)}
+#catalog .bar{padding:10px 12px}
+#catalog .bar select{min-height:clamp(42px,5.4vh,52px)}
+#catalog .count{margin:clamp(6px,1.2vh,14px) 0 0;font-size:14px}
+#catalog .grid{flex:1;min-height:0;margin-top:clamp(8px,1.2vh,14px);gap:clamp(12px,1.8vh,22px);grid-template-rows:repeat(2,minmax(0,1fr))}
+#catalog .grid:empty{display:none}
+#catalog .card{aspect-ratio:auto;height:100%}
+#catalog .card .info{padding:clamp(10px,1.4vh,16px) 18px}
+}
+/* планшет */
+@media(max-width:1024px){.menu{display:none}.burger{display:grid}nav .lang{margin-left:auto}
+
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.revs{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}.pic{aspect-ratio:16/10}
+.m{grid-template-columns:minmax(0,1fr)}.m .ph{min-height:0;height:38vh}
+.pick::before{background:linear-gradient(180deg,rgba(14,12,10,.35),rgba(14,12,10,.6) 45%,var(--bg) 92%)}}
+@media(max-width:760px){.stats{grid-template-columns:minmax(0,1fr)}.stats div{padding:20px 22px}.steps{grid-template-columns:minmax(0,1fr)}.steps div{padding:22px}}
+/* телефон */
+@media(max-width:600px){nav{inset:8px 8px auto}nav .glass{padding:8px 8px 8px 16px;gap:8px}nav>.glass>.btn{display:none}.logo{letter-spacing:.08em;font-size:14px}
+.hero{padding:96px 0 28px;min-height:100svh}h1{font-size:clamp(38px,11vw,52px)}.hero p.lead{text-shadow:0 1px 12px rgba(0,0,0,.7);margin:16px 0 22px}
+.search{grid-template-columns:minmax(0,1fr);padding:12px}
+.grid,.two{grid-template-columns:minmax(0,1fr)}.card{aspect-ratio:4/5}
+.bar{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:12px}.bar label.f:last-child{grid-column:1/-1}
+.band{padding:64px 0}.pains div{padding:18px 20px}summary{font-size:17px}details{padding:0 18px}
+dialog{max-width:100vw;max-height:100dvh;height:100dvh;margin:0}.m{border-radius:0;height:100%;overflow-y:auto;border:0}.m .body{padding:22px 18px 28px}
+.float{display:flex;transition:opacity .25s,transform .25s;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:19;box-shadow:0 10px 30px rgba(0,0,0,.5)}body{padding-bottom:84px}
+footer{padding:56px 0 28px}.float.hide{opacity:0;transform:translateY(120%);pointer-events:none}}
+/* ПРОПОЗИЦІЯ на один екран (телефон і планшет): 6 карток сіткою 2×3 + фільтри сховані в кнопку «Фільтри» */
+.fbtn{display:none}
+@media(max-width:1024px) and (min-height:520px){
+#catalog{height:100svh;height:100dvh;padding:calc(12px + env(safe-area-inset-top)) 0 calc(12px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+#catalog>.wrap{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;position:relative}
+#catalog .ctool{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#catalog .count{margin:0;font-size:14px}
+.fbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--gline);background:rgba(255,248,236,.06);color:var(--ink,#f3eee6);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.fbtn svg{width:18px;height:18px;stroke:var(--acc);fill:none;stroke-width:2;stroke-linecap:round}
+.fbtn .n{min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--acc);color:#1a140c;font-size:12px;display:grid;place-items:center}
+.fbtn .n[hidden]{display:none}
+#catalog .bar{display:none;position:absolute;z-index:6;top:54px;left:max(5vw,18px);right:max(5vw,18px);margin:0;background:rgba(20,17,13,.96);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+#catalog .bar.open{display:grid}
+#catalog .grid{flex:1;min-height:0;margin-top:clamp(8px,1.2vh,12px);grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));gap:clamp(8px,1.2vh,14px)}
+#catalog .grid:empty{display:none}
+#catalog .card{aspect-ratio:auto;height:100%;border-radius:clamp(14px,3.2vw,22px)}
+#catalog .card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#catalog .chip{top:6px;left:6px;padding:3px 9px;font-size:11px}
+#catalog .card .info{left:6px;right:6px;bottom:6px;padding:clamp(6px,.9vh,10px) clamp(8px,2.4vw,14px);border-radius:clamp(10px,2.6vw,16px);background:rgba(20,17,13,.72)}
+#catalog .card .price{display:block;font-size:clamp(15px,min(4.6vw,2.5vh),22px);line-height:1.15}
+#catalog .card .meta{font-size:clamp(11px,min(3.1vw,1.55vh),13px);line-height:1.3;gap:0 8px;margin-top:2px}
+#catalog .card .meta span{white-space:nowrap}
+}
+/* ТЕЛЕФОН І ПЛАНШЕТ: кожна секція — окремий екран, один свайп = одна секція (Hero → Пропозиція → Відгуки → Заявка → Футер) */
+@media(max-width:1024px) and (min-height:520px){
+html{scroll-snap-type:y mandatory}
+#heroTrack,#catalog,#reviews,#pick,footer{scroll-snap-align:start;scroll-snap-stop:always}
+body{padding-bottom:0!important}
+/* ВІДГУКИ на один екран: заголовок + картка + стрілки; фото в картці стискається, якщо екран низький */
+#reviews{height:100svh;height:100dvh;padding:calc(14px + env(safe-area-inset-top)) 0 calc(12px + env(safe-area-inset-bottom));display:flex;flex-direction:column}
+#reviews>.wrap{flex:1;min-height:0;width:100%;display:flex;flex-direction:column;justify-content:center}
+#reviews h2{font-size:clamp(28px,min(8.4vw,4.8dvh),46px);margin:0;flex:none}
+#reviews .revs{flex:0 1 auto;min-height:0;margin-top:clamp(10px,2dvh,24px);padding-top:6px;padding-bottom:10px;align-items:stretch}
+#reviews .rev{display:flex;flex-direction:column;min-height:0;overflow:hidden;padding:clamp(16px,2.4dvh,24px);gap:clamp(8px,1.5dvh,16px)}
+#reviews .rtop{flex:0 1 auto;min-height:0}
+#reviews .rev .stars,#reviews .rev blockquote{flex:none}
+#reviews .rev blockquote{font-size:clamp(14px,2.1dvh,17px);line-height:1.5}
+#reviews .rnav{flex:none;margin-top:clamp(6px,1.4dvh,18px)}
+/* ФУТЕР рівно в екран */
+footer{height:100svh;height:100dvh;min-height:0}
+/* ЗАЯВКА: щонайменше екран; якщо форма вища — гортається всередині */
+#pick{min-height:100svh;min-height:100dvh}
+}
+@media(max-width:600px) and (min-height:520px){
+#reviews .rtop{display:flex;flex-direction:column;align-items:stretch;flex-wrap:nowrap}
+#reviews .rtop .who{flex:none}
+#reviews .rph{width:100%;height:auto;flex:0 1 150px;min-height:0;max-height:150px;object-fit:cover}
+}
+/* ТЕЛЕФОН І ПЛАНШЕТ: кнопки швидкого доступу (Квартири · Відгуки · Підбір квартири) — другим рядком у верхній панелі */
+@media(max-width:1024px){
+nav .glass{flex-wrap:wrap;row-gap:8px}
+nav .menu{display:flex;order:10;flex:1 1 100%;margin:0;gap:6px}
+nav .menu a{flex:1 1 auto;display:grid;place-items:center;min-height:40px;padding:0 10px;border:1px solid var(--gline);border-radius:999px;background:rgba(255,248,236,.05);color:var(--ink);font-size:14px;font-weight:500;white-space:nowrap}
+nav .menu a:active{background:rgba(255,248,236,.14)}
+nav .menu a[href="#reviews"]{display:none}
+.hero{padding-top:calc(var(--navH,110px) + 14px)}
+}
+@media(max-width:600px){nav .glass{padding:8px}nav .logo{padding-left:8px}}
+@media(max-width:380px){nav .menu{gap:4px}nav .menu a{padding:0 7px;font-size:13px}}
+</style>
+</head>
+<body>
+<nav><div class="glass">
+  <a class="logo" href="#top" aria-label="KYIV KEYS"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="#d8b27a"/><circle cx="13" cy="10.5" r="3.4" fill="#d8b27a"/><path d="M11.3 12.5h3.4l1 7h-5.4z" fill="#d8b27a"/></svg>KYIV <span>KEYS</span></a>
+  <div class="menu"><a href="#catalog" data-t="nav1"></a><a href="#reviews" data-t="nav3"></a><a href="#pick" data-t="pickEy"></a></div>
+  <div class="lang" role="group" aria-label="Мова / Language"><button type="button" data-l="uk" aria-pressed="true">UA</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+  <a class="btn" href="#pick" data-t="cta"></a>
+  <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="drop" aria-label="Меню"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 14h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+</div>
+<div class="drop glass" id="drop"><a href="#catalog" data-t="nav1"></a><a href="#reviews" data-t="nav3"></a><a href="#pick" data-t="cta"></a></div></nav>
+
+<div class="hero-track" id="heroTrack">
+<header class="hero" id="top">
+  <video src="https://res.cloudinary.com/o97tftly/video/upload/v1796813379/%D0%BB%D0%B5%D0%B3%D0%BA%D0%B0_%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F.mp4" poster="https://res.cloudinary.com/o97tftly/video/upload/so_0,w_1280,f_auto,q_auto/v1796556940/veo-3.1-generate-001_Create_one_continuous_photorealistic_shot_from_the_stormy_night_start_frame_to_t-0.jpg" muted playsinline preload="none" width="1280" height="720" aria-hidden="true"></video>
+  <div class="wrap hgrid">
+    <div class="htext"><div class="eyebrow" data-t="heroEy"></div>
+    <h1 data-t="heroH"></h1>
+    <p class="lead" data-t="heroP"></p></div>
+    <div class="search glass" id="search">
+      <div class="deal" role="group" aria-label="Оренда або купівля"><button type="button" data-d="rent" aria-pressed="true" data-t="rent"></button><button type="button" data-d="buy" aria-pressed="false" data-t="buy"></button></div>
+      <button class="btn" type="button" id="go" data-t="find"></button>
+    </div>
+  </div>
+</header>
+</div>
+
+<!-- 2. ПРОПОЗИЦІЯ: квартири -->
+<section class="band" id="catalog"><div class="wrap">
+  <h2 class="sr" data-t="catH"></h2>
+  <div class="bar glass" id="fBar" style="margin-top:0">
+    <label class="f"><span data-t="deal"></span><select id="fDeal"></select></label>
+    <label class="f"><span data-t="district"></span><select id="fDist"></select></label>
+    <label class="f"><span data-t="rooms"></span><select id="fRooms"></select></label>
+    <label class="f"><span data-t="budget"></span><select id="fBudget"></select></label>
+    <label class="f"><span data-t="sort"></span><select id="fSort"></select></label>
+  </div>
+  <div class="ctool"><p class="count" id="count" aria-live="polite"></p><button class="fbtn" type="button" id="fBtn" aria-expanded="false" aria-controls="fBar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span data-t="filters"></span><span class="n" id="fN" hidden></span></button></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty glass" id="empty"><p data-t="empty"></p><a class="btn" href="#pick" style="margin-top:16px" data-t="cta"></a></div>
+</div></section>
+
+<!-- 3. ВІДГУК -->
+<section class="band" id="reviews" style="background:var(--bg2)"><div class="wrap">
+  <h2><span data-t="revH1"></span> <span class="acc" data-t="revH2"></span></h2>
+  <div class="revs" id="revs">
+    <figure class="rev glass rv1"><div class="rtop"><figcaption class="who"><img class="ava" src="img/ava-roman.webp" alt="" width="124" height="124" loading="lazy" decoding="async"><span><b data-t="r4n"></b><small data-t="r4r"></small></span></figcaption><img class="rph" src="img/rev-room.webp" alt="" width="296" height="208" loading="lazy" decoding="async"></div><div class="stars" aria-label="5/5">★★★★★</div><blockquote data-t="r4"></blockquote></figure>
+    <figure class="rev glass rv2"><div class="rtop"><figcaption class="who"><img class="ava" src="img/ava-olena.webp" alt="" width="124" height="124" loading="lazy" decoding="async"><span><b data-t="r1n"></b><small data-t="r1r"></small></span></figcaption></div><div class="stars" aria-label="5/5">★★★★★</div><blockquote data-t="r1"></blockquote></figure>
+    <figure class="rev glass rv3"><div class="rtop"><figcaption class="who"><img class="ava" src="img/ava-andrii.webp" alt="" width="124" height="124" loading="lazy" decoding="async"><span><b data-t="r2n"></b><small data-t="r2r"></small></span></figcaption></div><div class="stars" aria-label="5/5">★★★★★</div><blockquote data-t="r2"></blockquote></figure>
+    <figure class="rev glass rv4"><div class="rtop"><figcaption class="who"><img class="ava" src="img/ava-marina.webp" alt="" width="124" height="124" loading="lazy" decoding="async"><span><b data-t="r3n"></b><small data-t="r3r"></small></span></figcaption></div><div class="stars" aria-label="5/5">★★★★★</div><blockquote data-t="r3"></blockquote></figure>
+    <figure class="rev glass rv5"><div class="rtop"><figcaption class="who"><img class="ava" src="img/ava-iryna.webp" alt="" width="124" height="124" loading="lazy" decoding="async"><span><b data-t="r5n"></b><small data-t="r5r"></small></span></figcaption><img class="rph" src="img/rev-kitchen.webp" alt="" width="236" height="204" loading="lazy" decoding="async"></div><div class="stars" aria-label="5/5">★★★★★</div><blockquote data-t="r5"></blockquote></figure>
+  </div>
+  <div class="rnav" id="rnav"><button class="arr" type="button" id="rPrev" aria-label="Попередній відгук">&#8249;</button><div class="dots" id="rDots"></div><button class="arr" type="button" id="rNext" aria-label="Наступний відгук">&#8250;</button></div>
+</div></section>
+
+<!-- 4. ЗАКЛИК ДО ДІЇ -->
+<section class="band pick" id="pick">
+  <img src="img/pick-room.webp" srcset="img/pick-room-1000.webp 1000w, img/pick-room.webp 2000w" sizes="100vw" width="2000" height="1116" alt="" loading="lazy" decoding="async">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow" data-t="pickEy"></div>
+      <h2 data-t="pickH"></h2>
+      <p class="mut" style="margin-top:18px;font-size:18px;max-width:46ch" data-t="pickP"></p>
+    </div>
+    <form class="glass" id="form" novalidate>
+      <!-- TODO: підключити відправку заявок (Telegram-бот через свій сервер, Formspree, Google Forms тощо). Зараз дані нікуди не йдуть. -->
+      <div id="fields" style="display:grid;gap:14px">
+        <input class="hp" type="text" name="company" id="qHp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="two">
+          <label class="f"><span data-t="deal"></span><select id="qDeal" name="deal"></select></label>
+          <label class="f"><span data-t="district"></span><select id="qDist" name="dist"></select></label>
+          <label class="f"><span data-t="rooms"></span><select id="qRooms" name="rooms"></select></label>
+          <label class="f"><span data-t="budget"></span><select id="qBudget" name="budget"></select></label>
+        </div>
+        <div class="two">
+        <label class="f"><span data-t="name"></span><input id="qName" name="name" autocomplete="name"></label>
+        <label class="f"><span data-t="contact"></span><input id="qContact" name="contact" autocomplete="tel" placeholder="+380 / @telegram"></label>
+        </div>
+        <label class="f"><span data-t="wish"></span><textarea id="qWish" name="wish"></textarea></label>
+        <div class="err" id="err" role="alert"></div>
+        <button class="btn" type="submit" data-t="send"></button>
+        <p class="demo" style="margin:0"><span data-t="consent1"></span> <a href="privacy.html" data-t="consent2" style="color:var(--ink)"></a></p>
+        <p class="demo" style="margin:0" data-t="formDemo"></p>
+      </div>
+      <div class="ok" id="ok" role="status"><h3 data-t="okH"></h3><p class="mut" style="margin-top:10px" data-t="okP"></p><button class="btn line" type="button" id="again" style="margin-top:20px" data-t="again"></button></div>
+    </form>
+  </div>
+</section>
+
+<!-- 5. ФУТЕР -->
+<footer><div class="fbg" aria-hidden="true"></div><p class="big" id="big"><span>KYIV KEYS</span></p><div class="wrap">
+  <div class="cols">
+    <div><span data-t="fAbout"></span><br><a href="privacy.html" data-t="privacy" style="color:var(--mut)"></a></div>
+    <!-- TODO: замінити демо-телефон, пошту й адресу на справжні -->
+    <div><span data-t="fContact"></span><br><a href="tel:+380440000000">+380 44 000 00 00</a><br><a href="mailto:hello@kyivkeys.demo">hello@kyivkeys.demo</a><br><span data-t="fAddr"></span></div>
+    <!-- TODO: справжні акаунти; зробити посиланнями https://t.me/... та https://instagram.com/... з target="_blank" rel="noopener noreferrer" -->
+    <div><span data-t="fSocial"></span><br><span style="color:var(--ink)">Telegram: @kyivkeys_demo</span><br><span style="color:var(--ink)">Instagram: @kyivkeys.demo</span></div>
+  </div>
+</div></footer>
+
+<a class="btn float" href="#pick" data-t="cta"></a>
+
+<dialog id="dlg" aria-labelledby="mTitle"><div class="m glass" style="position:relative">
+  <button class="x" type="button" id="close" aria-label="Закрити">×</button>
+  <div class="ph"><img id="mImg" src="" alt=""></div>
+  <div class="body">
+    <div><div class="eyebrow" id="mEy"></div><h2 id="mTitle" style="font-size:clamp(28px,3.4vw,40px)"></h2></div>
+    <div class="card-price" id="mPrice" style="font-size:30px;font-weight:500"></div>
+    <div class="specs" id="mSpecs"></div>
+    <p class="mut" id="mText"></p>
+    <a class="btn" href="#pick" id="mBtn" data-t="like"></a>
+  </div>
+</div></dialog>
+
+<script>{
+const T={uk:{nav1:"Квартири",nav2:"Як ми працюємо",nav3:"Відгуки",cta:"Підібрати квартиру",heroEy:"Агенція нерухомості · Київ",heroH:"Ключі від вашого Києва",heroP:"Підбираємо квартири для оренди й купівлі. Перевіряємо кожен об'єкт і власника — ви бачите тільки те, що справді варто подивитися.",rent:"Оренда",buy:"Купівля",district:"Район",rooms:"Кімнати",budget:"Бюджет",find:"Показати квартири",deal:"Угода",sort:"Сортування",demo:"Демо-сайт для портфоліо: агенція, об'єкти й ціни вигадані.",
+probEy:"Знайомо?",probH:"Шукати квартиру в Києві — виснажливо",p1b:"Оголошення-пастки",p1:"Фото з чужої квартири, ціна «від» і «вже здали» після першого дзвінка.",p2b:"Тижні на перегляди",p2:"Десятки поїздок містом, щоб побачити три варіанти, які хоч трохи схожі на правду.",p3b:"Страх за документи",p3:"Незрозуміло, хто власник, чи чиста історія і що саме ви підписуєте.",
+howEy:"Як ми працюємо",howH:"Три кроки до ваших ключів",s1h:"Розповідаєте, що шукаєте",s1:"Район, кімнати, бюджет і що для вас важливо — 2 хвилини у формі.",s2h:"Отримуєте добірку",s2:"Надсилаємо лише перевірені варіанти з реальними фото й планами.",s3h:"Дивитеся й заселяєтеся",s3:"Організуємо перегляди та супроводжуємо угоду до передачі ключів.",
+catEy:"Квартири",filters:"Фільтри",catH:"Зараз у добірці",all:"Усі",any:"Будь-який",sAsc:"Спершу дешевші",sDesc:"Спершу дорожчі",sArea:"За площею",found:n=>`Знайдено: ${n}`,empty:"За цими фільтрами нічого немає. Залиште заявку — підберемо вручну.",perM:"/міс",m2:"м²",r:n=>n+(n>=4?"+ кімн.":" кімн."),
+faqEy:"Питання",faqH:"Що зазвичай питають",
+pickEy:"Підбір квартири",pickH:"Скажіть, що шукаєте — решту зробимо ми",pickP:"Залиште коротку заявку. Агент напише вам і надішле добірку перевірених квартир.",name:"Ваше ім'я",contact:"Телефон або Telegram",wish:"Що ще важливо (необов'язково)",send:"Отримати добірку",formDemo:"Демо-режим: дані нікуди не надсилаються.",okH:"Заявку прийнято",okP:"Це демо: у справжньому сайті агент написав би вам протягом години.",again:"Нова заявка",errName:"Вкажіть ваше ім'я",errContact:"Вкажіть телефон або Telegram",
+like:"Хочу схожу квартиру",consent1:"Натискаючи кнопку, ви погоджуєтесь з",consent2:"політикою конфіденційності",privacy:"Політика конфіденційності",errSend:"Не вдалося надіслати. Спробуйте ще раз або напишіть нам.",fAbout:"Агенція нерухомості в Києві. Оренда й купівля квартир.",fContact:"Контакти",fAddr:"Офіс: вул. Прикладна, 1, Київ",fSocial:"Ми в соцмережах",st1:"років на ринку Києва",st2:"угод купівлі супроводили",st3:"квартир здали в оренду",revEy:"Відгуки",revH:"Що кажуть наші клієнти",revH1:"Що кажуть",revH2:"наші клієнти",r1:"«Шукали квартиру пів року, все не те. Тут за два тижні показали три варіанти, і другий виявився наш. Документи перевірили самі, я тільки підписала.»",r1n:"Олена",r1r:"Купила квартиру на Печерську",r2:"«Переїжджав з іншого міста і боявся шахраїв. Агент провів відеоперегляд, усе показав чесно. Заселився за тиждень, без сюрпризів.»",r2n:"Андрій",r2r:"Орендує квартиру на Подолі",r3:"«Хороший простір, кухня і тихий район. Нам підібрали саме те, ще й допомогли домовитись про ціну. Тепер рекомендуємо друзям.»",r3n:"Марина і Тарас",r3r:"Купили квартиру на Оболоні",r4:"«Швидко підібрали варіант. Агент постійно був на зв’язку, відповідав на всі питання. Дуже задоволений!»",r4n:"Роман",r4r:"Купив квартиру в Голосієві",r5:"«Чудовий сервіс! Швидко знайшли квартиру моєї мрії. Все чесно, прозоро та без зайвих турбот. Рекомендую!»",r5n:"Ірина",r5r:"Орендує квартиру на Печерську",floor:"Поверх",area:"Площа",roomsL:"Кімнати",dealL:"Угода"},
+en:{nav1:"Apartments",nav2:"How we work",nav3:"Reviews",cta:"Find my apartment",heroEy:"Real estate agency · Kyiv",heroH:"The keys to your Kyiv",heroP:"We find apartments to rent and to buy. Every listing and owner is checked — you only see what is truly worth a visit.",rent:"Rent",buy:"Buy",district:"District",rooms:"Rooms",budget:"Budget",find:"Show apartments",deal:"Deal",sort:"Sort",demo:"Portfolio demo: the agency, listings and prices are fictional.",
+probEy:"Sound familiar?",probH:"Apartment hunting in Kyiv is exhausting",p1b:"Bait listings",p1:"Photos of another flat, prices “from”, and “already rented” after the first call.",p2b:"Weeks of viewings",p2:"Dozens of trips across the city to see three options that are almost as advertised.",p3b:"Paperwork worries",p3:"Who is the real owner, is the history clean, and what exactly are you signing?",
+howEy:"How we work",howH:"Three steps to your keys",s1h:"Tell us what you need",s1:"District, rooms, budget and what matters to you — 2 minutes in the form.",s2h:"Get a shortlist",s2:"We send only verified options with real photos and floor plans.",s3h:"View and move in",s3:"We arrange viewings and guide the deal all the way to the keys.",
+catEy:"Apartments",filters:"Filters",catH:"In our selection now",all:"All",any:"Any",sAsc:"Price: low to high",sDesc:"Price: high to low",sArea:"By area",found:n=>`Found: ${n}`,empty:"Nothing matches these filters. Leave a request and we will search by hand.",perM:"/mo",m2:"m²",r:n=>n+(n>=4?"+ rooms":n==1?" room":" rooms"),
+faqEy:"FAQ",faqH:"What people usually ask",
+pickEy:"Apartment search",pickH:"Tell us what you need — we do the rest",pickP:"Leave a short request. An agent will message you with a shortlist of verified apartments.",name:"Your name",contact:"Phone or Telegram",wish:"Anything else that matters (optional)",send:"Get my shortlist",formDemo:"Demo mode: nothing is sent anywhere.",okH:"Request received",okP:"This is a demo: on a real site an agent would reply within an hour.",again:"New request",errName:"Please enter your name",errContact:"Please enter a phone or Telegram",
+like:"I want one like this",consent1:"By sending, you agree to our",consent2:"privacy policy",privacy:"Privacy policy",errSend:"Could not send. Please try again or message us.",fAbout:"Real estate agency in Kyiv. Apartments to rent and buy.",fContact:"Contacts",fAddr:"Office: 1 Example St, Kyiv",fSocial:"Follow us",st1:"years on the Kyiv market",st2:"purchases guided to the keys",st3:"apartments rented out",revEy:"Reviews",revH:"What our clients say",revH1:"What our",revH2:"clients say",r1:"“We searched for half a year and nothing fit. Here we saw three options in two weeks, and the second one was ours. They checked all the papers — I only had to sign.”",r1n:"Olena",r1r:"Bought an apartment in Pechersk",r2:"“I was moving from another city and afraid of scams. The agent ran a video viewing and showed everything honestly. Moved in within a week, no surprises.”",r2n:"Andrii",r2r:"Renting in Podil",r3:"“A good space, a kitchen and a quiet area. They found exactly that and even helped us agree on the price. Now we recommend them to friends.”",r3n:"Maryna and Taras",r3r:"Bought an apartment in Obolon",r4:"“They found an option fast. The agent was always in touch and answered every question. Very happy!”",r4n:"Roman",r4r:"Bought an apartment in Holosiiv",r5:"“Great service! They quickly found my dream apartment. Honest, transparent and no extra hassle. Highly recommend!”",r5n:"Iryna",r5r:"Renting in Pechersk",floor:"Floor",area:"Area",roomsL:"Rooms",dealL:"Deal"}};
+const D={pechersk:["Печерськ","Pechersk"],lypky:["Липки","Lypky"],podil:["Поділ","Podil"],obolon:["Оболонь","Obolon"],pozniaky:["Позняки","Pozniaky"],holosiiv:["Голосіїв","Holosiiv"]};
+const L=[
+{id:1,img:"p1",deal:"buy",d:"lypky",rooms:3,area:118,floor:"9/12",price:365000,t:["Резиденція з каміном","Residence with a fireplace"],x:["Тиха вулиця Липок, біокамін, панорамні вікна, дві спальні з гардеробними.","A quiet Lypky street, bio-fireplace, panoramic windows, two bedrooms with walk-in closets."]},
+{id:2,img:"p2",deal:"rent",d:"podil",rooms:2,area:74,floor:"14/16",price:1400,t:["Вид на Дніпро","Dnipro river view"],x:["Вечірня панорама на річку, кухня-вітальня, 7 хвилин пішки до метро.","Evening river panorama, open kitchen-living room, 7 minutes' walk to the metro."]},
+{id:3,img:"p3",deal:"buy",d:"pechersk",rooms:4,area:165,floor:"21/24",price:540000,t:["Пентхаус у Печерську","Pechersk penthouse"],x:["Галерейний коридор, вид на центр, приватний ліфт і два паркомісця.","Gallery hallway, city-centre view, private lift and two parking spaces."]},
+{id:4,img:"p4",deal:"rent",d:"obolon",rooms:1,area:46,floor:"6/9",price:750,t:["Студія біля набережної","Studio by the embankment"],x:["Темний мінімалізм, ролети, 5 хвилин до Оболонської набережної.","Dark minimalism, roller blinds, 5 minutes to the Obolon embankment."]},
+{id:5,img:"p5",deal:"buy",d:"pozniaky",rooms:2,area:68,floor:"11/25",price:112000,t:["Лаунж-квартира","Lounge apartment"],x:["Кінозона з підсвіткою, мармурова стіна, новий будинок з укриттям.","Lit cinema corner, marble wall, new building with a shelter."]},
+{id:6,img:"p6",deal:"rent",d:"holosiiv",rooms:3,area:96,floor:"4/10",price:1900,t:["Квартира для вечерь","Apartment for dinners"],x:["Велика їдальня на 8 гостей, вбудований бар, поруч Голосіївський парк.","Large dining room for 8, built-in bar, next to Holosiivskyi Park."]}];
+const IW={p1:[933,1400],p2:[736,1308],p3:[736,1104],p4:[896,1344],p5:[735,485],p6:[736,1101]};
+const B={rent:[[0,"any"],[800,"≤ $800"],[1500,"≤ $1 500"],[2500,"≤ $2 500"]],buy:[[0,"any"],[150000,"≤ $150 000"],[400000,"≤ $400 000"],[700000,"≤ $700 000"]]};
+let lang="uk";try{lang=localStorage.getItem("kk-lang")||"uk"}catch(e){}
+const $=id=>document.getElementById(id),t=k=>T[lang][k];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>"$"+n.toLocaleString("uk-UA").replace(/ |,/g," ");
+const priceTxt=a=>fmt(a.price)+(a.deal=="rent"?t("perM"):"");
+const opts=(el,list,val)=>{el.innerHTML=list.map(([v,l])=>`<option value="${v}">${esc(l)}</option>`).join("");if(val!=null)el.value=val};
+function fill(prefix,deal,keep){
+  const dEl=$(prefix+"Dist"),rEl=$(prefix+"Rooms"),bEl=$(prefix+"Budget"),k=keep?[dEl.value,rEl.value,bEl.value]:[];
+  opts(dEl,[["",t(prefix=="q"?"any":"all")],...Object.entries(D).map(([k,v])=>[k,v[lang=="uk"?0:1]])],k[0]);
+  opts(rEl,[["",t(prefix=="q"?"any":"all")],["1","1"],["2","2"],["3","3"],["4","4+"]],k[1]);
+  opts(bEl,B[deal].map(([v,l])=>[v||"",v?l:t(prefix=="q"?"any":"all")]),k[2]);
+}
+let sDeal="rent";
+function render(){
+  const deal=$("fDeal").value,dist=$("fDist").value,rooms=+$("fRooms").value,bud=+$("fBudget").value,s=$("fSort").value;
+  let r=L.filter(a=>(!deal||a.deal==deal)&&(!dist||a.d==dist)&&(!rooms||(rooms==4?a.rooms>=4:a.rooms==rooms))&&(!bud||a.price<=bud));
+  r.sort((a,b)=>s=="desc"?b.price-a.price:s=="area"?b.area-a.area:a.price-b.price);
+  if(!deal&&s!="area")r.sort((a,b)=>a.deal==b.deal?0:a.deal=="rent"?-1:1);
+  $("count").textContent=t("found")(r.length);
+  $("grid").innerHTML=r.map(a=>`<button class="card" type="button" data-id="${a.id}"><img src="img/${a.img}.webp" srcset="img/${a.img}-640.webp 640w, img/${a.img}.webp ${IW[a.img][0]}w" sizes="(max-width:1024px) 46vw, 400px" width="${IW[a.img][0]}" height="${IW[a.img][1]}" alt="${esc(a.t[lang=="uk"?0:1])}" loading="lazy" decoding="async"><span class="chip">${esc(t(a.deal))}</span><span class="info glass"><span class="price">${esc(priceTxt(a))}</span><span class="meta"><span>${esc(D[a.d][lang=="uk"?0:1])}</span><span>${a.area} ${t("m2")}</span><span>${esc(t("r")(a.rooms))}</span></span></span></button>`).join("");
+  $("empty").style.display=r.length?"none":"block";
+  fCount();
+}
+/* КНОПКА «ФІЛЬТРИ» (телефон/планшет): на кнопці — скільки фільтрів увімкнено */
+function fCount(){const n=["fDeal","fDist","fRooms","fBudget"].filter(id=>$(id).value).length;const b=$("fN");b.textContent=n||"";b.hidden=!n}
+{const fb=$("fBtn"),bar=$("fBar"),isOpen=()=>bar.classList.contains("open");
+  const setF=o=>{bar.classList.toggle("open",o);fb.setAttribute("aria-expanded",o)};
+  fb.addEventListener("click",()=>{setF(!isOpen());if(isOpen())bar.querySelector("select").focus({preventScroll:true})});
+  document.addEventListener("click",e=>{if(isOpen()&&!bar.contains(e.target)&&!fb.contains(e.target))setF(false)});
+  addEventListener("keydown",e=>{if(e.key==="Escape"&&isOpen()){setF(false);fb.focus()}});
+  addEventListener("resize",()=>{if(getComputedStyle(fb).display==="none")setF(false)});}
+function setLang(l){
+  lang=l;document.documentElement.lang=l=="uk"?"uk":"en";try{localStorage.setItem("kk-lang",l)}catch(e){}
+  document.querySelectorAll("[data-t]").forEach(e=>{const v=T[l][e.dataset.t];if(typeof v=="string")e.textContent=v});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==l));
+  const fd=$("fDeal").value;opts($("fDeal"),[["",t("all")],["rent",t("rent")],["buy",t("buy")]],fd);
+  fill("f",$("fDeal").value||"buy",true);
+  opts($("fSort"),[["asc",t("sAsc")],["desc",t("sDesc")],["area",t("sArea")]],$("fSort").value||"asc");
+  const qd=$("qDeal").value||"rent";opts($("qDeal"),[["rent",t("rent")],["buy",t("buy")]],qd);fill("q",qd,true);
+  render();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
+document.querySelectorAll(".deal button").forEach(b=>b.addEventListener("click",()=>{sDeal=b.dataset.d;document.querySelectorAll(".deal button").forEach(x=>x.setAttribute("aria-pressed",x==b))}));
+$("go").addEventListener("click",()=>{
+  $("fDeal").value=sDeal;fill("f",sDeal,false);render();
+  $("catalog").scrollIntoView();
+});
+$("fDeal").addEventListener("change",()=>{fill("f",$("fDeal").value||"buy",false);render()});
+["fDist","fRooms","fBudget","fSort"].forEach(id=>$(id).addEventListener("change",render));
+$("qDeal").addEventListener("change",()=>fill("q",$("qDeal").value,false));
+const dlg=$("dlg");let cur=null;
+$("grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(!c)return;cur=L.find(a=>a.id==c.dataset.id);const i=lang=="uk"?0:1;
+  $("mImg").src="img/"+cur.img+".webp";$("mImg").alt=cur.t[i];$("mEy").textContent=D[cur.d][i]+" · "+t(cur.deal);$("mTitle").textContent=cur.t[i];$("mPrice").textContent=priceTxt(cur);$("mText").textContent=cur.x[i];
+  $("mSpecs").innerHTML=[[t("area"),cur.area+" "+t("m2")],[t("roomsL"),cur.rooms],[t("floor"),cur.floor],[t("dealL"),t(cur.deal)]].map(([k,v])=>`<div><small>${esc(k)}</small><b>${esc(v)}</b></div>`).join("");
+  dlg.showModal()});
+$("close").addEventListener("click",()=>dlg.close());
+dlg.addEventListener("click",e=>{if(e.target==dlg)dlg.close()});
+$("mBtn").addEventListener("click",()=>{dlg.close();if(!cur)return;$("qDeal").value=cur.deal;fill("q",cur.deal,false);$("qDist").value=cur.d;$("qRooms").value=String(Math.min(cur.rooms,4));
+  const b=B[cur.deal].find(([v])=>v&&cur.price<=v);if(b)$("qBudget").value=b[0];
+  $("qWish").value=(lang=="uk"?"Схожа на: ":"Similar to: ")+cur.t[lang=="uk"?0:1]});
+$("form").addEventListener("submit",e=>{e.preventDefault();const err=$("err");
+  if(!$("qName").value.trim()){err.textContent=t("errName");$("qName").focus();return}
+  const c=$("qContact").value.trim();if(c.replace(/\D/g,"").length<9&&!/^@?[a-z0-9_]{5,}$/i.test(c)){err.textContent=t("errContact");$("qContact").focus();return}
+  if($("qHp").value){$("fields").style.display="none";$("ok").classList.add("on");return}
+  /* TODO: тут надсилати дані форми на сервер; при помилці показати err.textContent=t("errSend") */
+  err.textContent="";$("fields").style.display="none";$("ok").classList.add("on");
+  try{window.dataLayer&&dataLayer.push({event:"generate_lead"});window.fbq&&fbq("track","Lead")}catch(x){}});
+$("again").addEventListener("click",()=>{$("form").reset();$("ok").classList.remove("on");$("fields").style.display="grid";setLang(lang)});
+const bg=$("burger"),dr=$("drop");
+bg.addEventListener("click",()=>{const o=dr.classList.toggle("on");bg.setAttribute("aria-expanded",o)});
+dr.addEventListener("click",e=>{if(e.target.closest("a")){dr.classList.remove("on");bg.setAttribute("aria-expanded",false)}});
+const fl=document.querySelector(".float"),seen=new Set();
+const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));fl.classList.toggle("hide",seen.size>0)},{threshold:.15});
+io.observe($("search"));io.observe($("form"));
+/* на телефоні кнопка «Підібрати квартиру» ховається, коли видно стрілки відгуків — щоб не закривала їх */
+io.observe($("rnav"));
+/* на телефоні кнопка ховається над сіткою квартир — щоб не закривала нижні картки */
+io.observe($("grid"));
+/* у футері кнопка теж ховається — щоб не закривала контакти */
+io.observe(document.querySelector("footer"));
+/* SCROLL-DRIVEN HERO: скрол 0→100% = відео 0→кінець; текст і пошук плавно йдуть вгору й зникають на 0→35% */
+const track=$("heroTrack"),hv=document.querySelector('.hero>video'),hc=document.querySelector('.hero .wrap');
+if(hv&&track){hv.muted=true;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){hv.loop=true;const p=hv.play();if(p&&p.catch)p.catch(()=>{})}
+  else{
+    let ready=false,target=0,busy=false,raf=0;
+    const seek=()=>{if(!ready)return;if(Math.abs(hv.currentTime-target)<.04){busy=false;return}busy=true;hv.currentTime=target};
+    hv.addEventListener('seeked',()=>{busy=false;seek()});
+    const onMeta=()=>{ready=true;hv.pause();upd()};
+    hv.addEventListener('loadedmetadata',onMeta);
+    /* відео вантажимо цілком у пам'ять, щоб перемотка працювала на будь-якому хостингу */
+    fetch(hv.getAttribute('src')).then(r=>r.ok?r.blob():Promise.reject()).then(b=>{hv.preload='auto';hv.src=URL.createObjectURL(b);hv.load()}).catch(()=>{hv.preload='auto';hv.load();if(hv.readyState>=1)onMeta()});
+    const unlock=()=>{const p=hv.play();if(p&&p.then)p.then(()=>{hv.pause();seek()}).catch(()=>{})};
+    document.addEventListener('touchstart',unlock,{once:true,passive:true});
+    function upd(){raf=0;
+      const h=track.offsetHeight-innerHeight,p=h>0?Math.min(1,Math.max(0,scrollY/h)):0;
+      if(ready&&hv.duration){target=p*Math.max(0,hv.duration-.05);if(!busy)seek()}
+      hv.style.transform=`scale(${(1+.25*p).toFixed(4)})`;
+      const q=Math.min(1,p/.35),e=q<.5?2*q*q:1-Math.pow(-2*q+2,2)/2;
+      hc.style.transform=`translateY(${(-90*e).toFixed(1)}px)`;hc.style.opacity=(1-e).toFixed(3);hc.style.pointerEvents=e>.9?'none':''}
+    addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});
+    addEventListener('resize',upd);requestAnimationFrame(upd);
+  }
+}
+/* ДОВОДЧИК hero → ПРОПОЗИЦІЯ: після кінця анімації hero плавно доводимо до каталогу (під шапку) і назад */
+const cat=$("catalog"),navEl=document.querySelector('nav'),navBox=document.querySelector('nav>.glass');
+const navH=()=>Math.ceil(navEl.offsetTop+navBox.offsetHeight);
+/* ПАНЕЛЬ: ховається, коли крутиш вниз; з'являється, коли крутиш вгору */
+let ny=scrollY;
+/* панель видно лише на самому верху; далі ховається при будь-якому скролі; на комп'ютері з'являється, якщо підвести мишку до верхнього краю */
+addEventListener('scroll',()=>{const y=scrollY;ny=y;
+  navEl.classList.toggle('up',y>60&&!$("drop").classList.contains('on'))},{passive:true});
+addEventListener('mousemove',e=>{if(scrollY>60&&!$("drop").classList.contains('on'))navEl.classList.toggle('up',e.clientY>100)},{passive:true});
+navEl.addEventListener('focusin',()=>navEl.classList.remove('up'));
+const setNav=()=>document.documentElement.style.setProperty('--navH',navH()+'px');requestAnimationFrame(setNav);addEventListener('resize',setNav);
+if(track&&cat&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  /* ДОВОДЧИК СЕКЦІЙ: hero → квартири на всіх пристроях; на комп'ютері кожен скрол = рівно наступна/попередня секція */
+  let lastY=scrollY,userAt=0,anim=false,quiet=0;
+  const now=()=>performance.now();
+  const desk=()=>matchMedia('(min-width:1025px) and (min-height:640px)').matches;
+  /* телефон/планшет: секції перемикає сам браузер (scroll-snap у CSS), тому доводчик тут не втручається */
+  const mob=()=>matchMedia('(max-width:1024px) and (min-height:520px)').matches;
+  const maxY=()=>document.documentElement.scrollHeight-innerHeight;
+  const topOf=el=>Math.round(el.getBoundingClientRect().top+scrollY);
+  const heroEnd=()=>track.offsetTop+track.offsetHeight-innerHeight;
+  const points=()=>{const p=[heroEnd(),topOf(cat)];
+    if(desk()){["reviews","pick"].forEach(id=>p.push(topOf($(id))));p.push(topOf(document.querySelector('footer')))}
+    const m=maxY();return [...new Set(p.map(v=>Math.min(v,m)))].sort((x,y)=>x-y)};
+  const locked=()=>anim||now()<quiet;
+  const glide=to=>{anim=true;const from=scrollY,d=to-from,t0=now(),dur=Math.min(900,Math.max(450,Math.abs(d)*.6));
+    const step=()=>{const k=Math.min(1,(now()-t0)/dur),e=1-Math.pow(1-k,3);scrollTo({top:from+d*e,behavior:'instant'});
+      if(k<1)requestAnimationFrame(step);else{anim=false;quiet=now()+300;lastY=scrollY}};
+    requestAnimationFrame(step)};
+  /* куди доводити: наступна/попередня точка, якщо вона ближче ніж екран; інакше звичайний скрол */
+  const target=dir=>{const y=scrollY,P=points();if(y<P[0]-2)return null;
+    if(dir>0){const n=P.find(v=>v>y+2);return n==null||n-y>innerHeight+2?null:n}
+    const p=[...P].reverse().find(v=>v<y-2);return p==null||y-p>innerHeight+2?null:p};
+  const mark=()=>{userAt=now()};
+  addEventListener('wheel',e=>{
+    if(locked()){e.preventDefault();if(!anim)quiet=now()+160;return}
+    mark();if(!desk()||Math.abs(e.deltaY)<Math.abs(e.deltaX)||e.ctrlKey)return;
+    const t=target(Math.sign(e.deltaY));if(t!=null){e.preventDefault();glide(t)}},{passive:false});
+  addEventListener('touchmove',e=>{if(locked())e.preventDefault();else mark()},{passive:false});
+  addEventListener('touchend',mark,{passive:true});
+  document.addEventListener('click',()=>{userAt=0},true);
+  addEventListener('scroll',()=>{const y=scrollY,dir=Math.sign(y-lastY);lastY=y;
+    if(anim||!dir||now()-userAt>1200||mob())return;
+    const a=heroEnd(),b=topOf(cat);if(b-a<8)return;
+    if(dir>0&&y>a-2&&y<b-2)glide(b);
+    else if(dir<0&&y<b-2&&y>a+2)glide(a)},{passive:true});
+}
+
+/* КЛАВІША ↓: одне коротке натискання = миттєво початок наступної секції. Порядок: Hero → Пропозиція → Відгуки → Футер.
+   Уся доріжка анімації Hero — не зупинка: з будь-якої точки Hero перше ↓ відкриває Пропозицію. Утримання (автоповтор) ігнорується. */
+{const kSecs=()=>[$("catalog"),$("reviews"),document.querySelector('footer')];
+/* верх секції рівно під край екрана: шапка після скролу ховається, а секції з текстом мають свій відступ під неї — тому сусідній блок не видно */
+const kTop=el=>Math.max(0,Math.round(el.getBoundingClientRect().top+scrollY));
+addEventListener('keydown',e=>{
+  const up=e.key==='ArrowUp';
+  if((e.key!=='ArrowDown'&&!up)||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  const a=document.activeElement;
+  if(a&&(/^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName)||a.isContentEditable))return;
+  if($("drop").classList.contains('on')||dlg.open)return;
+  e.preventDefault();
+  if(e.repeat)return;
+  const m=document.documentElement.scrollHeight-innerHeight,y=scrollY;
+  /* ↑: Футер → Відгуки → Пропозиція → початок Hero (верх сторінки) */
+  const P=kSecs().map(el=>Math.min(kTop(el),m));
+  const n=up?[0,...P].reverse().find(v=>v<y-2):P.find(v=>v>y+2);
+  if(n!=null)window.scrollTo({top:n,behavior:'instant'})},{capture:true});
+}
+/* ВІДГУКИ: карусель зі стрілками і крапками */
+{const rv=$("revs"),rn=$("rnav"),rd=$("rDots"),rc=[...rv.children];
+const step=()=>rc[1]?rc[1].offsetLeft-rc[0].offsetLeft:1;
+const pages=()=>Math.max(1,rc.length-Math.max(1,Math.round((rv.clientWidth+22)/step()))+1);
+const rCur=()=>Math.min(pages()-1,Math.round(rv.scrollLeft/step()));
+const rMark=()=>{const c=rCur();[...rd.children].forEach((b,i)=>b.setAttribute('aria-current',i==c))};
+const rBuild=()=>{const n=pages();rn.hidden=n<2;rd.innerHTML=Array.from({length:n},(_,i)=>`<button type="button" aria-label="${i+1}"></button>`).join("");rMark()};
+const rGo=i=>{const n=pages();i=(i+n)%n;rv.scrollTo({left:i*step(),behavior:'smooth'})};
+$("rPrev").addEventListener('click',()=>rGo(rCur()-1));$("rNext").addEventListener('click',()=>rGo(rCur()+1));
+rd.addEventListener('click',e=>{const b=e.target.closest('button');if(b)rGo([...rd.children].indexOf(b))});
+rv.addEventListener('scroll',()=>requestAnimationFrame(rMark),{passive:true});
+addEventListener('resize',rBuild);requestAnimationFrame(rBuild);}
+/* ФУТЕР: напис KYIV KEYS рівно на всю ширину між однаковими відступами */
+{const bg=$("big"),sp=bg.firstElementChild;
+const fit=()=>{bg.style.fontSize="100px";const cs=getComputedStyle(bg),av=bg.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),w=sp.getBoundingClientRect().width;if(w>0&&av>0)bg.style.fontSize=(100*av/w*.995).toFixed(2)+"px";
+  /* напис у точно тому ж місці, де був: відступ = колонки + колишній демо-рядок з відступами */
+  const cl=document.querySelector('footer .cols');if(cl)bg.style.marginBottom=(40+cl.offsetHeight+40+(innerWidth<500?42:21))+"px"};
+requestAnimationFrame(fit);addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);}
+setLang(lang);
+}</script>
+</body>
+</html>
